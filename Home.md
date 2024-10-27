@@ -21,7 +21,7 @@
 | Are there any incorporated elements that encourage learning? | Understanding cause and effect through interaction and basic commands | ✔ | | |
 
 
-# Team Number: 01
+
 
 ## Activity 1
 
