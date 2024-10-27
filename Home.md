@@ -51,3 +51,9 @@
 | 3          | Indication         | LED Light        | Buzzer          | Display             | Vibration                        |
 | 4          | Sensors            | IR Sensor        | Ultrasonic      |                     | Navigation                       |
 | 5          | Mechanism          | Neck Rotation    | Blinking        | Flapping of Wings   | Artificial fire effect from mouth|
+# Concept Design
+
+| Serial No. | Subfunctions     | Concept 1        | Concept 2      | Concept 3        | Concept 4 |
+|------------|------------------|------------------|----------------|------------------|-----------|
+| 1          | Input System     | Software Based   | Automated      | Electrically     |           |
+| 2          | Indicatio
